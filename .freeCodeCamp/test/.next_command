@@ -101,3 +101,5 @@ help
 ./counddown.sh 10
 ./countdown.sh 10
 help
+ls/
+ls --color=auto /
