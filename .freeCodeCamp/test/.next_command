@@ -184,3 +184,4 @@ help [[ expression ]]
 __vsc_prompt_cmd_original
 [[ "hello world" =~ "lo wor" ]]
 [[ "hello world" =~ "lo wor" ]]
+[[ "hello world" =~ ^h ]]
