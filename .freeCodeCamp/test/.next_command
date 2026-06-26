@@ -156,3 +156,5 @@ help let
 touch fortune.sh
 chmod -x fortune.sh
 chmod +x fortune.sh
+.\fortune.sh
+./fortune.sh
