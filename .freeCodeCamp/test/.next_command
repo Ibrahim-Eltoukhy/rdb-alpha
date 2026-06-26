@@ -116,3 +116,4 @@ touch bingo.sh
 chmod +x
 chmod +x bingo.sh
 ./bingo.sh
+printenv
